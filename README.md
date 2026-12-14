@@ -1,7 +1,7 @@
 
 # Color-Sorting-Robot
 ![Box Picking robot](Box%20Picking)
-![Box Picking robot](Box%20Picking(2))
+![Box Picking robot](Box%20Picking%20(2))
 A robotics simulation project where a robot **picks up boxes based on their color** from a rotating conveyor and **sorts them into their respective positions**. A graph displays information about the robot's sorting task.
 
 ## About
